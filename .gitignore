@@ -1,0 +1,22 @@
+# Python
+*.pyc
+__pycache__/
+env/
+*.sqlite3
+
+# Node
+node_modules/
+build/
+dist/
+
+# Django
+*.log
+staticfiles/
+local_settings.py
+
+# OS
+.DS_Store
+
+# Docker
+*.env
+.env.*
